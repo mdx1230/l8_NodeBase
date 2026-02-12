@@ -1,0 +1,53 @@
+{
+  
+	"name": "nodeproject",
+  
+	"version": "1.0.0",
+  
+	"description": "",
+  
+	"main": "index.js",
+  
+	"scripts": {
+  
+	  
+	"build": "dotenv -e .env.production node mode.js",
+  
+	  
+	"start": "dotenv -e .env.development node mode.js",
+  
+	  
+	"deploy": "dotenv -e .env.domain node mode.js",
+  
+	  
+	"dev": "nodemon mode.js"
+  
+	},
+  
+	"author": "",
+  
+	"license": "ISC",
+  
+	"dependencies": {
+  
+	  
+	"bcrypt": "^5.1.0",
+  
+	  
+	"dotenv": "^17.2.4",
+  
+	  
+	"dotenv-cli": "^11.0.0",
+  
+	  
+	"node-fetch": "^2.7.0"
+  
+	},
+  
+	"devDependencies": {
+  
+	  
+	"nodemon": "^3.1.11"
+  
+	}
+}
